@@ -1,18 +1,20 @@
-# Predicting Mumbai rent with a neural network
+# Assignment 04 — Neural Networks
 
-**Published Hugging Face model:** [Mumbai Rental Price Estimator](https://huggingface.co/iaac-maai/day4-group3-mumbai-rent-mlp)
+## Predicting Mumbai Rent with a Neural Network
+
+**Published Hugging Face model:** [Mumbai Rental Price Estimator](https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rent-mlp)
 **Model card:** [View model documentation](models/README.md)
 
 **Training notebook:** [neural_network.ipynb](notebook/neural_network.ipynb)
 
 **Evaluation results:** [evaluation.json](reports/evaluation.json)
 
-**AI Methods I · Day 4 · Track A1 · IAAC MaAI 2026/27**
-**Group 3:** Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal.
+**IAAC MaAI 2026–2027 | Term 1 | AI Methods I | Track A1**
+**Group 03:** Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal.
 
 ## What is the project about?
 
-The project investigates whether a small neural network can predict monthly residential rental prices in Mumbai, India, using property listing characteristics. It builds on the Day 2 assignment, which used a Random Forest regression model, and compares both approaches on the same test data.
+The project investigates whether a small neural network can predict monthly residential rental prices in Mumbai, India, using property listing characteristics. It builds on Assignment 02 (Supervised Learning), which used a Random Forest regression model, and compares both approaches on the same test data.
 
 ### Use case and intended users
 

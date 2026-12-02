@@ -6,7 +6,7 @@ import re
 from urllib.request import urlopen
 
 DATA_SHA256 = '354d28e07432137cdc97a2197a556269137e74135af01186420e2e2917a19ee9'
-DATA_URL = ('https://raw.githubusercontent.com/iaac-maai/group-3-day2-assignment/'
+DATA_URL = ('https://raw.githubusercontent.com/iaac-maai/2627-t1-aim1-g03-supervised-learning/'
             '6b2a6d17af8c4d8950f12e60dc97f8b9a8d4dbc1/data/mumbai_cleaned.csv')
 MODEL_FILES = ('model.pt', 'scaler.joblib', 'config.json')
 
@@ -28,7 +28,7 @@ def ensure_data(root):
     if not path.exists():
         download(DATA_URL, path, DATA_SHA256)
     if hashlib.sha256(path.read_bytes()).hexdigest() != DATA_SHA256:
-        raise ValueError('Use the unchanged Day 2 CSV: its contents and row order determine the test split.')
+        raise ValueError('Use the unchanged Assignment 02 CSV: its contents and row order determine the test split.')
     return path
 
 def ensure_model(root):

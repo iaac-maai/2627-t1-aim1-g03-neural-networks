@@ -12,13 +12,15 @@ metrics:
   - rmse
   - r2
 ---
-# Mumbai rental MLP
+# Assignment 04 — Neural Networks
 
-This model estimates monthly advertised Mumbai rent from eight property features. It was trained from scratch for AI Methods I, Day 4, Track A1 at IAAC. The aim is to compare a neural network with the group's Day 2 Random Forest on the same problem.
+## Mumbai Rental MLP
+
+This model estimates monthly advertised Mumbai rent from eight property features. It was trained from scratch for Assignment 04 — Neural Networks, IAAC MaAI 2026–2027 | Term 1 | AI Methods I | Track A1 | Group 03. The aim is to compare a neural network with the group's Assignment 02 Random Forest on the same problem.
 
 **Authors:** Ahmed Belahcen, Nandini Rathod, Sanjana Kiran and Akanksha Dhumal.
-**Source:** https://github.com/iaac-maai/group-3-day4-assignment
-**Published model:** https://huggingface.co/iaac-maai/day4-group3-mumbai-rent-mlp
+**Source:** https://github.com/iaac-maai/2627-t1-aim1-g03-neural-networks
+**Published model:** https://huggingface.co/iaac-maai/2627-t1-aim1-g03-mumbai-rent-mlp
 **Pinned revision:** `1b628c61c956fdd97543c1f21e258d023a041109`.
 
 ## Model at a glance
@@ -141,7 +143,7 @@ from urllib.request import urlretrieve
 
 folder = Path("models")
 folder.mkdir(exist_ok=True)
-repo = "iaac-maai/day4-group3-mumbai-rent-mlp"
+repo = "iaac-maai/2627-t1-aim1-g03-mumbai-rent-mlp"
 revision = "1b628c61c956fdd97543c1f21e258d023a041109"
 for name in ("model.pt", "scaler.joblib", "config.json"):
     if not (folder / name).exists():
